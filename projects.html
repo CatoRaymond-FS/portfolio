@@ -52,7 +52,7 @@
             <h3>After (secure-auth-ts)</h3>
             <ul class="feature-list">
               <li><code>.env</code> secrets, <code>helmet</code>, explicit CORS, <code>zod</code> + 10kb limit</li>
-              <li><code>bcrypt</code> (cost 12, 72-byte cap) + timing-safe login compare</li>
+              <li><code>bcrypt</code> (cost 12, 72-byte cap) + timing-safe digest verification</li>
               <li>SHA-256 session tokens in DB, <code>HttpOnly</code> cookies, RBAC, <code>node:test</code> suite</li>
             </ul>
           </div>

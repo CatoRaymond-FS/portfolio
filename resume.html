@@ -53,11 +53,25 @@
         </div>
         <ul class="feature-list">
           <li>Refactored legacy auth into ESM TypeScript + Express + PostgreSQL (<code>pg.Pool</code>) with parameterized queries, <code>zod</code> validation, <code>helmet</code>, strict CORS, rate limiting, and 10kb body cap.</li>
-          <li>Implemented <code>bcrypt</code> (cost 12, 72-byte cap), timing-safe login, SHA-256 sessions in DB, <code>HttpOnly</code>/<code>SameSite=Lax</code> cookies, revocation, and <code>requireAuth</code>/<code>requireRole('admin')</code> RBAC.</li>
+          <li>Implemented <code>bcrypt</code> (cost 12, 72-byte cap), SHA-256 sessions in DB with timing-safe verification, <code>HttpOnly</code>/<code>SameSite=Lax</code> cookies, revocation, and <code>requireAuth</code>/<code>requireRole('admin')</code> RBAC.</li>
           <li>Verified with <code>node:test</code> (<code>npm run test:auth</code>): signup, <code>409</code> conflicts, cookie flags, <code>403</code> RBAC enforcement, and logout invalidation.</li>
         </ul>
         <a href="https://github.com/CatoRaymond-FS/secure-auth-ts" target="_blank" rel="noreferrer">
           github.com/CatoRaymond-FS/secure-auth-ts
+        </a>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h3>token-lab</h3>
+          <span class="badge">Single-Use Token Lab</span>
+        </div>
+        <ul class="feature-list">
+          <li>PostgreSQL (<code>pg.Pool</code>) magic-link and password-reset tokens with SHA-256 digests, revoke-on-issue, and atomic <code>UPDATE ... RETURNING</code> consumption.</li>
+          <li>Verified with 12 <code>node:test</code> cases covering replay blocks, TTL expiry, cross-purpose isolation, and <code>202</code> enumeration-safe routes.</li>
+        </ul>
+        <a href="https://github.com/CatoRaymond-FS/token-lab" target="_blank" rel="noreferrer">
+          github.com/CatoRaymond-FS/token-lab
         </a>
       </article>
 
