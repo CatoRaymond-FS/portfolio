@@ -6,7 +6,7 @@
     <title>Resume | Raymond Lee Cato Jr.</title>
     <link rel="stylesheet" href="css/styles.css" />
   </head>
-  <body>
+  <body class="resume-page">
     <header class="site-header">
       <div class="nav-inner">
         <a class="brand" href="index.html">Raymond Cato</a>
@@ -52,10 +52,9 @@
           <span class="badge">Flagship Refactor from loginWithAuth</span>
         </div>
         <ul class="feature-list">
-          <li>Refactored a legacy authentication project into an ESM TypeScript + Express service backed by PostgreSQL (<code>pg.Pool</code>).</li>
-          <li>Implemented <code>bcrypt</code> credential hashing (cost 12, 72-byte cap), timing-safe login verification, <code>zod</code> validation, <code>helmet</code>, strict CORS, rate limiting, and a 10kb JSON payload cap.</li>
-          <li>Built stateful SHA-256 session storage in PostgreSQL with <code>HttpOnly</code> / <code>SameSite=Lax</code> cookies, logout revocation, and <code>requireAuth</code> / <code>requireRole('admin')</code> RBAC middleware.</li>
-          <li>Added a <code>node:test</code> integration suite (<code>npm run test:auth</code>) verifying signup, <code>409</code> conflicts, cookie attributes, <code>403</code> RBAC denials, and revocation.</li>
+          <li>Refactored legacy auth into ESM TypeScript + Express + PostgreSQL (<code>pg.Pool</code>) with parameterized queries, <code>zod</code> validation, <code>helmet</code>, strict CORS, rate limiting, and 10kb body cap.</li>
+          <li>Implemented <code>bcrypt</code> (cost 12, 72-byte cap), timing-safe login, SHA-256 sessions in DB, <code>HttpOnly</code>/<code>SameSite=Lax</code> cookies, revocation, and <code>requireAuth</code>/<code>requireRole('admin')</code> RBAC.</li>
+          <li>Verified with <code>node:test</code> (<code>npm run test:auth</code>): signup, <code>409</code> conflicts, cookie flags, <code>403</code> RBAC enforcement, and logout invalidation.</li>
         </ul>
         <a href="https://github.com/CatoRaymond-FS/secure-auth-ts" target="_blank" rel="noreferrer">
           github.com/CatoRaymond-FS/secure-auth-ts
