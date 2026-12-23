@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume | Raymond Lee Cato Jr.</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-inner">
+        <a class="brand" href="index.html">Raymond Cato</a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="skills.html">Skills</a>
+          <a class="active" href="resume.html">Resume</a>
+          <a href="https://github.com/CatoRaymond-FS" target="_blank" rel="noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <span class="eyebrow">Curriculum Vitae</span>
+        <h1>Raymond Lee Cato Jr.</h1>
+        <p class="lead">
+          Douglas, GA &middot; 912-501-4690 &middot;
+          <a href="mailto:catoraymond@gmail.com">catoraymond@gmail.com</a> &middot;
+          <a href="https://github.com/CatoRaymond-FS" target="_blank" rel="noreferrer">GitHub</a>
+        </p>
+        <div class="actions">
+          <button class="btn btn-primary" type="button" onclick="window.print()">Print / Save PDF</button>
+          <a class="btn btn-secondary" href="projects.html#secure-auth-ts">View Case Study</a>
+        </div>
+      </section>
+
+      <h2>Professional Summary</h2>
+      <article class="card">
+        <p>
+          Full-stack developer focused on application security, TypeScript backend engineering,
+          and PostgreSQL persistence. Experienced refactoring legacy authentication flows into
+          hardened services with parameterized queries, SHA-256 session cookies, RBAC middleware,
+          and automated integration tests.
+        </p>
+      </article>
+
+      <h2>Projects</h2>
+      <article class="card card-featured">
+        <div class="card-header">
+          <h3>secure-auth-ts</h3>
+          <span class="badge">Flagship Refactor from loginWithAuth</span>
+        </div>
+        <ul class="feature-list">
+          <li>Refactored a legacy authentication project into an ESM TypeScript + Express service backed by PostgreSQL (<code>pg.Pool</code>).</li>
+          <li>Implemented <code>bcrypt</code> credential hashing (cost 12, 72-byte cap), timing-safe login verification, <code>zod</code> validation, <code>helmet</code>, strict CORS, rate limiting, and a 10kb JSON payload cap.</li>
+          <li>Built stateful SHA-256 session storage in PostgreSQL with <code>HttpOnly</code> / <code>SameSite=Lax</code> cookies, logout revocation, and <code>requireAuth</code> / <code>requireRole('admin')</code> RBAC middleware.</li>
+          <li>Added a <code>node:test</code> integration suite (<code>npm run test:auth</code>) verifying signup, <code>409</code> conflicts, cookie attributes, <code>403</code> RBAC denials, and revocation.</li>
+        </ul>
+        <a href="https://github.com/CatoRaymond-FS/secure-auth-ts" target="_blank" rel="noreferrer">
+          github.com/CatoRaymond-FS/secure-auth-ts
+        </a>
+      </article>
+
+      <h2>Work Experience</h2>
+      <article class="card">
+        <div class="card-header">
+          <h3>AI Researcher &mdash; Independent Contract</h3>
+          <span class="badge">Aug 2025 &ndash; Oct 2025</span>
+        </div>
+        <ul class="feature-list">
+          <li>Evaluated AI-generated content for accuracy, reliability, and usability.</li>
+          <li>Researched AI applications across gaming, film, and music and delivered technical feedback to improve tooling.</li>
+          <li>Contributed to education-focused systems and technical documentation.</li>
+        </ul>
+      </article>
+
+      <h2>Education</h2>
+      <article class="card">
+        <div class="card-header">
+          <h3>B.S. Web Development &mdash; Full Sail University</h3>
+          <span class="badge">Oct 2024</span>
+        </div>
+      </article>
+
+      <h2>Technical Skills</h2>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Languages &amp; Backend</h3>
+          <p>TypeScript, JavaScript (Node.js / ESM), Express, HTML, CSS, Python, FastAPI</p>
+        </article>
+        <article class="card">
+          <h3>Databases &amp; Security</h3>
+          <p>PostgreSQL (<code>pg.Pool</code>, parameterized SQL, <code>23505</code> mapping), <code>bcrypt</code>, SHA-256 sessions, <code>HttpOnly</code> cookies, RBAC, <code>helmet</code>, CORS, <code>zod</code>, <code>express-rate-limit</code></p>
+        </article>
+        <article class="card">
+          <h3>Testing &amp; Tooling</h3>
+          <p><code>node:test</code>, <code>tsc --noEmit</code>, Git / GitHub, Linux / SSH, <code>curl</code></p>
+        </article>
+        <article class="card">
+          <h3>Frontend &amp; Platforms</h3>
+          <p>React, Three.js, Tailwind, GitHub Pages, Railway, Android (DeX)</p>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Raymond Cato &middot;
+        <a href="projects.html">Projects</a> &middot;
+        <a href="skills.html">Skills</a> &middot;
+        <a href="resume.html">Resume</a> &middot;
+        <a href="https://github.com/CatoRaymond-FS" target="_blank" rel="noreferrer">GitHub</a>
+      </p>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>
