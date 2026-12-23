@@ -407,3 +407,136 @@ code {
     text-decoration: none !important;
   }
 }
+
+/* Final print override: lock resume to 1 page */
+@media print {
+  @page {
+    size: letter portrait;
+    margin: 0.3in;
+  }
+
+  html,
+  body,
+  body.resume-page {
+    width: 100% !important;
+    min-height: 0 !important;
+    height: auto !important;
+    overflow: visible !important;
+    background: #fff !important;
+    color: #111827 !important;
+    font-size: 8.2pt !important;
+    line-height: 1.24 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  body.resume-page header,
+  body.resume-page nav,
+  body.resume-page footer,
+  body.resume-page .site-header,
+  body.resume-page .site-footer,
+  body.resume-page .actions,
+  body.resume-page .btn,
+  body.resume-page .eyebrow,
+  body.resume-page script {
+    display: none !important;
+  }
+
+  body.resume-page .container,
+  body.resume-page main {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  body.resume-page .hero {
+    margin: 0 0 6px 0 !important;
+    padding: 0 0 4px 0 !important;
+    border-bottom: 1px solid #cbd5e1 !important;
+  }
+
+  body.resume-page h1 {
+    font-size: 15pt !important;
+    line-height: 1.15 !important;
+    margin: 0 0 2px 0 !important;
+  }
+
+  body.resume-page .lead {
+    font-size: 8pt !important;
+    margin: 0 !important;
+  }
+
+  body.resume-page h2 {
+    font-size: 8.8pt !important;
+    letter-spacing: 0.05em !important;
+    text-transform: uppercase !important;
+    margin: 7px 0 3px 0 !important;
+    padding-bottom: 1px !important;
+    border-bottom: 1px solid #cbd5e1 !important;
+    break-after: avoid !important;
+    page-break-after: avoid !important;
+  }
+
+  body.resume-page .card,
+  body.resume-page .card-featured {
+    display: block !important;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    margin: 0 0 4px 0 !important;
+    padding: 0 !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  body.resume-page .card-header {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: baseline !important;
+    margin: 0 0 2px 0 !important;
+  }
+
+  body.resume-page .card-header h3 {
+    font-size: 9pt !important;
+    margin: 0 !important;
+  }
+
+  body.resume-page .badge {
+    background: transparent !important;
+    color: #334155 !important;
+    border: 1px solid #94a3b8 !important;
+    padding: 0 4px !important;
+    font-size: 7pt !important;
+  }
+
+  body.resume-page .feature-list {
+    margin: 2px 0 3px 14px !important;
+    padding: 0 !important;
+  }
+
+  body.resume-page .feature-list li {
+    margin: 0 0 1.5px 0 !important;
+  }
+
+  body.resume-page .grid-2 {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 4px 12px !important;
+  }
+
+  body.resume-page .grid-2 .card h3 {
+    font-size: 8.3pt !important;
+    margin: 0 !important;
+  }
+
+  body.resume-page .grid-2 .card p {
+    font-size: 7.8pt !important;
+    margin: 0 !important;
+  }
+
+  body.resume-page .tags,
+  body.resume-page .tag {
+    display: none !important;
+  }
+}
