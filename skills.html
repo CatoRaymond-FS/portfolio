@@ -1,35 +1,91 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Contact Me</title>
-  <link rel="stylesheet" href="css/styles.css" />
-</head>
-<body>
-  <header>
-    <h1>Raymond Cato</h1>
-    <nav>
-<a href="index.html">About Me</a>
-      <a href="projects.html">Projects</a>
-      <a href="edtech.html">HoloTips</a>
-      <a href="research.html">Research</a>
-       <a href="skills.html">Contact Me</a>
-    </nav>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skills | Raymond Cato</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-inner">
+        <a class="brand" href="index.html">Raymond Cato</a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a class="active" href="skills.html">Skills</a>
+          <a href="https://github.com/CatoRaymond-FS" target="_blank" rel="noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </header>
 
-  <main class="content contact-section">
-    <h1>Contact Me</h1>
-    <p>Feel free to reach out through any of the platforms below:</p>
-    <ul class="contact-list">
-      <li><strong>Email:</strong> <a href="mailto:catoraymond@gmail.com">catoraymond@gmail.com</a></li>
-      <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/raymond-cato-20a155210" target="_blank">Raymond Cato</a></li>
-      <li><strong>GitHub:</strong> <a href="https://github.com/CatoRaymond-FS" target="_blank">@CatoRaymond-FS</a></li>
-    </ul>
-  </main>
+    <main class="container">
+      <section class="hero">
+        <span class="eyebrow">Capabilities</span>
+        <h1>Skills</h1>
+        <p class="lead">
+          Core backend, database, and application security practices verified through hands-on
+          refactors and integration tests.
+        </p>
+      </section>
 
-  <footer>
-    <p>&copy; 2025 Raymond Cato</p>
-  </footer>
-</body>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Backend &amp; Languages</h3>
+          <div class="tags">
+            <span class="tag">TypeScript</span>
+            <span class="tag">Node.js (ESM)</span>
+            <span class="tag">Express</span>
+            <span class="tag">REST APIs</span>
+          </div>
+          <p>Typed request validation with <code>zod</code>, graceful shutdowns, and clean middleware boundaries.</p>
+        </article>
+
+        <article class="card">
+          <h3>Databases &amp; Persistence</h3>
+          <div class="tags">
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">pg.Pool</span>
+            <span class="tag">Parameterized SQL</span>
+            <span class="tag">Indexes &amp; Constraints</span>
+          </div>
+          <p>Least-privilege roles, explicit column projections, and safe error mapping.</p>
+        </article>
+
+        <article class="card">
+          <h3>Application Security</h3>
+          <div class="tags">
+            <span class="tag">bcrypt</span>
+            <span class="tag">SHA-256 Sessions</span>
+            <span class="tag">HttpOnly Cookies</span>
+            <span class="tag">RBAC</span>
+            <span class="tag">Helmet &amp; CORS</span>
+            <span class="tag">Rate Limiting</span>
+          </div>
+          <p>Defending auth flows against SQLi, XSS cookie theft, CSRF posture issues, and brute force.</p>
+        </article>
+
+        <article class="card">
+          <h3>Testing &amp; Workflow</h3>
+          <div class="tags">
+            <span class="tag">node:test</span>
+            <span class="tag">tsc --noEmit</span>
+            <span class="tag">Git / GitHub</span>
+            <span class="tag">Linux / curl</span>
+          </div>
+          <p>Repeatable end-to-end auth/RBAC checks and defensive code reviews.</p>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Raymond Cato &middot;
+        <a href="index.html">Home</a> &middot;
+        <a href="projects.html">Projects</a> &middot;
+        <a href="https://github.com/CatoRaymond-FS" target="_blank" rel="noreferrer">GitHub</a>
+      </p>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
 </html>

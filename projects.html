@@ -1,93 +1,98 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects | Raymond Cato</title>
-  <link rel="stylesheet" href="css/styles.css">
-</head>
-<body class="page-layout">
-  <header>
-    <h1>Projects</h1>
-    <nav>
-      <a href="index.html">About Me</a>
-      <a href="projects.html">Projects</a>
-      <a href="edtech.html">HoloTips</a>
-      <a href="research.html">Research</a>
-      <a href="skills.html">Contact Me</a>
-    </nav>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | Raymond Cato</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-inner">
+        <a class="brand" href="index.html">Raymond Cato</a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a class="active" href="projects.html">Projects</a>
+          <a href="skills.html">Skills</a>
+          <a href="https://github.com/CatoRaymond-FS" target="_blank" rel="noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </header>
 
-  <main>
-    <section class="project">
-      <h2>User Authentication System</h2>
-      <p>
-        This backend project handles secure user authentication using modern practices including hashed passwords and protected routes.
-        It's designed with educational clarity and includes full documentation for setup and API usage.
-      </p>
-      <ul>
-        <li>User signup and login with password hashing via bcrypt</li>
-        <li>RESTful API built using Node.js, Express.js, and MySQL</li>
-        <li>Includes security considerations and developer setup guide</li>
-      </ul>
-      <p>
-        <a href="https://github.com/CatoRaymond-FS/loginWithAuth" target="_blank" rel="noreferrer">
-          GitHub Repository
-        </a>
-      </p>
-      <p>
-        <a href="docs/user-auth-system/index.html" target="_blank">Documentation</a>
-      </p>
-    </section>
+    <main class="container">
+      <section class="hero">
+        <span class="eyebrow">Case Studies</span>
+        <h1>Projects</h1>
+        <p class="lead">
+          Focused on defensive backend engineering, authentication architecture, and
+          verifiable security controls.
+        </p>
+      </section>
 
-   <section class="project">
-  <h2>Procedural Dungeon Generator</h2>
-  <p>
-    The Procedural Dungeon Generator is an AI-assisted web app that dynamically creates connected, explorable dungeon maps in real time. It uses a FastAPI backend with WebSocket streaming for live generation and a React + Three.js frontend for interactive 3D visualization.
-  </p>
-  <ul>
-    <li>Real-time dungeon generation through WebSockets</li>
-    <li>Interactive editing and AI entropy tracking</li>
-    <li>FastAPI backend with a React + Three.js frontend</li>
-  </ul>
-  <p>
-    <a href="https://github.com/CatoRaymond-FS/dungeonGenerator" target="_blank" rel="noreferrer">
-      GitHub Repository
-    </a>
-  </p>
-  <p>
-    <a href="https://CatoRaymond-FS.github.io/dungeonGenerator" target="_blank" rel="noreferrer">
-      Live Demo
-    </a>
-  </p>
-</section>
+      <article id="secure-auth-ts" class="card card-featured">
+        <div class="card-header">
+          <h3>secure-auth-ts</h3>
+          <span class="badge">Flagship &middot; Phases 1–3</span>
+        </div>
+        <p>
+          Defensive refactor of the legacy <code>loginWithAuth</code> project into an ESM
+          TypeScript + Express service backed by PostgreSQL.
+        </p>
+        <div class="grid-2">
+          <div>
+            <h3>Before (loginWithAuth)</h3>
+            <ul class="feature-list">
+              <li>Credentials and config mixed into source files</li>
+              <li>Permissive transport defaults and minimal input guards</li>
+              <li>No stateful session revocation or role checks</li>
+            </ul>
+          </div>
+          <div>
+            <h3>After (secure-auth-ts)</h3>
+            <ul class="feature-list">
+              <li><code>.env</code> secrets, <code>helmet</code>, explicit CORS, <code>zod</code> + 10kb limit</li>
+              <li><code>bcrypt</code> (cost 12, 72-byte cap) + timing-safe login compare</li>
+              <li>SHA-256 session tokens in DB, <code>HttpOnly</code> cookies, RBAC, <code>node:test</code> suite</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag">Node.js / ESM</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">express-rate-limit</span>
+          <span class="tag">cookie-parser</span>
+          <span class="tag">zod</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://github.com/CatoRaymond-FS/secure-auth-ts" target="_blank" rel="noreferrer">
+            View Repository
+          </a>
+        </div>
+      </article>
 
+      <article class="card">
+        <div class="card-header">
+          <h3>EdTech Backend API (Legacy Docs)</h3>
+          <span class="badge">Scheduled for Refactor</span>
+        </div>
+        <p>
+          Earlier API documentation retained temporarily in <code>docs/edtech-backend/</code>
+          while planning future hardening and consolidation.
+        </p>
+        <div class="actions">
+          <a class="btn btn-secondary" href="docs/edtech-backend/index.html">View Docs</a>
+        </div>
+      </article>
+    </main>
 
-    <section class="project">
-      <h2>EdTech Backend API</h2>
+    <footer class="site-footer">
       <p>
-        The EdTech Backend API is a Node.js + Express backend for managing users and courses in an educational platform. It uses MongoDB with Mongoose for data modeling and includes a built-in static frontend tester for experimenting with API calls.
+        Raymond Cato &middot;
+        <a href="index.html">Home</a> &middot;
+        <a href="skills.html">Skills</a> &middot;
+        <a href="https://github.com/CatoRaymond-FS" target="_blank" rel="noreferrer">GitHub</a>
       </p>
-      <ul>
-        <li>RESTful API for user and course management</li>
-        <li>Frontend tester UI for interactive API testing</li>
-        <li>Clean folder structure for scalability</li>
-        <li>Future-ready: JWT auth, admin dashboards, progress tracking</li>
-      </ul>
-      <p>
-        <a href="https://github.com/CatoRaymond-FS/edtech-backend" target="_blank" rel="noreferrer">GitHub Repository</a>
-      </p>
-      <p>
-        <a href="https://catoraymond-fs.github.io/edtech-backend/" target="_blank" rel="noreferrer">Live API Tester</a>
-      </p>
-      <p>
-        <a href="docs/edtech-backend/index.html" target="_blank" rel="noreferrer">Documentation</a>
-      </p>
-    </section>
-  </main>
-
-  <footer>
-    <p>© 2025 Raymond Cato</p>
-  </footer>
-</body>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
 </html>
